@@ -1,0 +1,13 @@
+{
+    "status": "success",
+    "timestamp": "2026-12-24T05:24:53.532108+00:00",
+    "original_records": 66113,
+    "unique_source_keys": 46411,
+    "redundant_source_records": 19702,
+    "matched_keys": 46411,
+    "records_loaded": 46411,
+    "eligible_records": 30853,
+    "states": 32,
+    "source_files": 32,
+    "execution_seconds": 0.82
+}
