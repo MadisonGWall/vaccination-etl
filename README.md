@@ -1,4 +1,5 @@
 # U.S. Vaccination ETL Pipeline
+[![Pipeline CI](https://github.com/MadisonGWall/vaccination-etl/actions/workflows/ci.yml/badge.svg)](https://github.com/MadisonGWall/vaccination-etl/actions/workflows/ci.yml)
 
 **Reconstructing a public health dataset, validating record integrity, and building a reusable Python and SQL pipeline.**
 
