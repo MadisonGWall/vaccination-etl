@@ -1,5 +1,5 @@
-# Exclude notebooks from language statistics
-*.ipynb linguist-detectable=false
+# Exclude the exploratory migration notebook
+migration.ipynb -linguist-detectable
 
-# Include SQL in language statistics
-*.sql linguist-detectable=true
+# Include standalone SQL files in language statistics
+*.sql linguist-detectable
