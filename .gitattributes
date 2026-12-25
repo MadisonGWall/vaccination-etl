@@ -1,0 +1,5 @@
+# Exclude notebooks from language statistics
+*.ipynb linguist-detectable=false
+
+# Include SQL in language statistics
+*.sql linguist-detectable=true
